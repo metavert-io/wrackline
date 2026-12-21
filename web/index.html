@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wrackline</title>
+  <link rel="stylesheet" href="./src/style.css" />
+  <link rel="stylesheet" href="./src/wrackline.css" />
+</head>
+<body>
+  <div id="top"></div>
+  <div id="hud"><div class="k">Daedala · three.js WebGPU</div><div class="t">Wrackline</div>
+    <div class="s" id="hint"></div><div class="st" id="status"></div></div>
+  <div id="panel"></div>
+  <div id="caption"><div class="k" id="cap-k"></div><div class="t" id="cap-t"></div></div>
+  <div id="card"></div>
+  <div id="toast"></div>
+  <div id="err"></div>
+  <div id="timeline">
+    <button id="tl-play" title="Play or pause (K)">❚❚</button>
+    <div id="tl-track"><input id="tl-range" type="range" min="0" max="240" step="0.1" value="0" /><div id="tl-ticks"></div></div>
+    <div id="tl-time">0:00</div>
+    <div id="tl-speed"><button data-s="1" class="on">1x</button><button data-s="2">2x</button><button data-s="4">4x</button></div>
+    <div id="tl-shots"></div>
+  </div>
+  <div id="start">
+    <div class="k">Daedala · three.js WebGPU</div>
+    <div class="t">Wrackline</div>
+    <div class="s">A pocket beach of pale sand between two headlands, the morning after a storm. Swell breaks over the offshore bar, re-forms and breaks
+      again on the shore; the swash runs up and back over sand that wets and dries, leaving swash marks and lines of foam;
+      a driftwood log and a float are lifted, stranded and floated again, and the rising tide moves the wrack line up the
+      beach. The water, the surf, the wet sand and the wind's chop are Daedala's solvers, running live.</div>
+    <div id="bar"><div id="fill"></div></div><div id="load">Starting…</div>
+    <div class="row"><button id="go-tour" disabled>The morning<span>a guided tour</span></button>
+      <button id="go-explore" class="alt" disabled>Explore<span>any time, any view</span></button></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

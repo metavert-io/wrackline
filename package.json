@@ -1,0 +1,30 @@
+{
+  "name": "wrackline",
+  "private": true,
+  "type": "module",
+  "description": "A pocket beach of pale sand between two cliffed headlands, the morning after a storm: spilling breakers over an offshore bar, run-up and backwash over sand that wets and dries, swash marks and foam lines, a driftwood log and a float lifted, stranded and floated again, and the rising tide moving the wrack line up the beach. Made with Daedala's surf solvers, live in three.js WebGPU.",
+  "license": "MIT",
+  "homepage": "https://metavert.io/3dweb/wrackline",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "setup": "npm run assets && npm run grid && npm run bake",
+    "assets": "node tools/fetch-assets.mjs",
+    "grid": "node tools/bake-grid.mjs",
+    "bake": "node --import ./tools/register.mjs tools/bake-beach.mjs",
+    "test": "node tools/check-bake.mjs",
+    "daedala": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "shot": "node tools/shot.mjs",
+    "shots": "node tools/shots.mjs"
+  },
+  "dependencies": {
+    "daedala": "github:metavert-io/daedala#v0.1.5",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^7.0.0"
+  }
+}

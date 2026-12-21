@@ -1,0 +1,67 @@
+{
+  "doc": "Wrackline's CC0 assets (node tools/fetch-assets.mjs). The dry sand of the upper beach and the berm (pale, wind-rippled), the dunes' looser sand, the damp sand the swash leaves and its backwash-striated face (the page darkens toward it with the solver's moisture and glazes it with the film); the driftwood log (a dead trunk, its bark bleached and worn to driftwood in the page), the rock outcrop at the beach's east end (a weed-hung shore rock, a low ledge of slabs, a boulder), the headlands that close the beach at both ends (a scanned coastal cliff 92 m long), the rock faces and platforms of the coast beyond them (projected three ways), the grassy, stony upland behind them all, shells for the litter; the float's scuffed plastic.",
+  "textures": {
+    "sand_dry": {
+      "id": "aerial_beach_01",
+      "size": 2048,
+      "disp": true
+    },
+    "sand_dune": {
+      "id": "sand_01",
+      "size": 2048
+    },
+    "sand_damp": {
+      "id": "damp_beach_sand",
+      "size": 2048,
+      "disp": true
+    },
+    "sand_tidal": {
+      "id": "damp_beach_sand_02",
+      "size": 2048,
+      "disp": true
+    },
+    "upland": {
+      "id": "coast_sand_rocks_02",
+      "size": 2048
+    },
+    "cliff_face": {
+      "id": "aerial_rocks_02",
+      "size": 2048
+    }
+  },
+  "models": {
+    "log": {
+      "id": "dead_tree_trunk",
+      "res": "2k"
+    },
+    "rock_reef": {
+      "id": "coast_rocks_05",
+      "res": "2k"
+    },
+    "rock_ledge": {
+      "id": "coast_land_rocks_03",
+      "res": "2k"
+    },
+    "boulder": {
+      "id": "boulder_01",
+      "res": "2k"
+    },
+    "cliff": {
+      "id": "coastal_cliff_01",
+      "res": "2k"
+    }
+  },
+  "ambientcg": {
+    "shells": {
+      "id": "ShellSet001",
+      "res": "2K",
+      "size": 2048,
+      "atlas": true
+    },
+    "float_plastic": {
+      "id": "Plastic010",
+      "res": "1K",
+      "size": 1024
+    }
+  }
+}

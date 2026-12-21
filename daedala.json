@@ -1,0 +1,46 @@
+{
+  "name": "wrackline",
+  "title": "Wrackline",
+  "edition": 3,
+  "description": "A pocket beach of pale sand between cliffed headlands the morning after a storm, on Daedala's surf solvers (ported from Swash): the surf zone and its swell, wet sand, FFT wind chop; a driftwood log and a float moved by the water; the rising tide moving the wrack line. three.js WebGPU.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "Dawn on a pocket beach: wind-rippled pale sand running down to the water, the low sun over the sea through a broken cloud deck, the swash glazing the lower beach and a dark cliffed headland closing the beach on the right."
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "bakes": [
+    {
+      "name": "grid",
+      "run": "node tools/bake-grid.mjs",
+      "outputs": [
+        "web/public/data/grid.*",
+        "web/public/data/terrain.*",
+        "web/public/data/far.*",
+        "web/public/data/wrack.json"
+      ],
+      "doc": "The beach's shallow-water grid (sand, rocks, the sea's band, the resting water table), the terrain beyond it (1 m), the far ground round everything (8 m) and the wrack at dawn."
+    },
+    {
+      "name": "beach",
+      "run": "node --import ./tools/register.mjs tools/bake-beach.mjs",
+      "outputs": [
+        "web/public/data/keys/**",
+        "web/public/data/run.json",
+        "web/public/data/bodies.bin"
+      ],
+      "doc": "The morning run headless: water, surf, wet sand, wrack, the log and the float; keyframes the page starts from."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "page": {
+    "dev": "http://127.0.0.1:4525/",
+    "preview": "http://127.0.0.1:4526/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "entry": "index.html"
+  },
+  "daedala": ">=0.1.5"
+}

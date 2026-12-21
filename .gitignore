@@ -1,0 +1,11 @@
+node_modules/
+local/
+web/dist/
+assets-src
+web/public/assets
+web/public/data
+web/public/data-next
+.daedala/
+.DS_Store
+*.log
+out/
