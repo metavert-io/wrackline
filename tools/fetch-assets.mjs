@@ -84,6 +84,13 @@ for (const a of want('ambientcg')) {
     const f = pick(suffix); if (!f) continue;
     magick(dir + res + '/' + f, '-resize', R, ...(as === 'color' || as === 'normal' ? [] : ['-colorspace', 'gray']), '-quality', '92', `${out}_${as}.webp`);
   }
+  // a material (not an atlas) also gets the packed AO, roughness, metalness map the page's loadMaps reads, as the
+  // Poly Haven textures do (no AO: white; metalness: none)
+  if (!a.atlas) {
+    const ao = pick('AmbientOcclusion'), rough = pick('Roughness');
+    const ch = (f, fill) => f ? [dir + res + '/' + f, '-resize', R, '-colorspace', 'gray'] : ['-size', `${S}x${S}`, `xc:${fill}`];
+    magick(...ch(ao, 'white'), ...ch(rough, 'gray50'), '-size', `${S}x${S}`, 'xc:black', '-combine', '-quality', '92', `${out}_orm.webp`);
+  }
   const c = await acgInfo(a.id); console.log(`ambientCG ${a.name.padEnd(12)} ${a.id} ${res}  (${c.title})`);
 }
 
