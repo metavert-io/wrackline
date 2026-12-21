@@ -9,7 +9,7 @@ and back over sand that wets and dries, leaving swash marks and lines of foam. A
 lifted, carried, stranded and floated again, and the rising tide moves the wrack line up the beach while the wind's chop
 rides the sea beyond the bar. It is kept simple: one beach, its water, its sand, a few rocks, a log and a float.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/6d3a3fe0-f48c-46e3-a2d0-91e5dff79193
 
 **See it live** at [demos.metavert.io/wrackline](https://demos.metavert.io/wrackline/), in a browser with WebGPU, and
 more about it at [metavert.io/3dweb/wrackline](https://metavert.io/3dweb/wrackline).
